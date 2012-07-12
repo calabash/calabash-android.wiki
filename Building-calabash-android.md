@@ -3,6 +3,8 @@ If you want to build calabash-android you can do the following.
 Clone `calabash-android`
 
     git clone https://github.com/calabash/calabash-android.git
+    git submodule init
+    git submodule update
 
 Make the changes you want to make.
 You can update the versions file if you want to. (`ruby-gem/lib/calabash-android/version.rb`)
