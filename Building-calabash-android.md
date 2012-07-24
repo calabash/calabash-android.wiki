@@ -13,3 +13,5 @@ To build and install the gem go to the `ruby-gem` folder run `rake install`
 
     cd ruby-gem
     rake install
+
+Note that only files that are added to git are included in the gem. That means you have to add any new file to git yourself before building the gem.
