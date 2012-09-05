@@ -1,0 +1,1 @@
+To add Google Maps Support you have to do the following.
