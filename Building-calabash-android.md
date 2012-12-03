@@ -24,3 +24,12 @@ To build and install the gem go to the `ruby-gem` folder run `rake install`
     rake install
 
 Note that only files that are added to git are included in the gem. That means you have to add any new file to git yourself before building the gem.
+
+## Resolving Errors
+
+    /test-server/build.xml:29: taskdef class com.android.ant.XPathTask cannot be found
+     using the classloader AntClassLoader[]
+
+Make sure ANDROID_HOME is set and try running with:
+
+`ruby-gem$ ANDROID_HOME=$ANDROID_HOME rake build`
