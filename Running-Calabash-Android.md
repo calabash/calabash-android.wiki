@@ -12,4 +12,8 @@ If you see the following exception, make sure `META-INF` was deleted.
 
 An example run using Bash:
 
-    calabash$ ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk 
+    calabash$ ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk
+
+If you get errors about the app not starting even though it works, set package name manually. The package name must be found in `adb shell ps`
+
+    calabash$ PACKAGE_NAME=com.my.package ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk
