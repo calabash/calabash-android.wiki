@@ -30,6 +30,4 @@ Note that only files that are added to git are included in the gem. That means y
     /test-server/build.xml:29: taskdef class com.android.ant.XPathTask cannot be found
      using the classloader AntClassLoader[]
 
-Make sure ANDROID_HOME is set and try running with:
-
-`ruby-gem$ ANDROID_HOME=$ANDROID_HOME rake build`
+On Ubuntu, make sure ANDROID_HOME is set and exported with `export ANDROID_HOME=/path/to/android-sdk-linux` in `~/.bashrc`
