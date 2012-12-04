@@ -10,3 +10,6 @@ If you see the following exception, make sure `META-INF` was deleted.
 
     jarsigner: unable to sign jar: java.util.zip.ZipException: invalid entry compressed size
 
+An example run using Bash:
+
+    calabash$ ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk 
