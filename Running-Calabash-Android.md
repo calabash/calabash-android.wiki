@@ -14,6 +14,6 @@ An example run using Bash:
 
     calabash$ ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk
 
-If you get errors about the app not starting even though it is running, set package name manually. The package name must be found in `adb shell ps`
+If you see `App did not start (RuntimeError)` even though it is running, set package name manually. The package name must be found in `adb shell ps`
 
     calabash$ PACKAGE_NAME=com.my.package ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk
