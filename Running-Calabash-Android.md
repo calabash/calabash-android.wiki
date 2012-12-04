@@ -10,10 +10,6 @@ If you see the following exception, make sure `META-INF` was deleted.
 
     jarsigner: unable to sign jar: java.util.zip.ZipException: invalid entry compressed size
 
-An example run using Bash:
+An example run using Bash. Make sure `export ANDROID_HOME=/path/to/android-sdk-linux` is in `~/.bashrc`
 
-    calabash$ ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk
-
-If you see `App did not start (RuntimeError)` even though it is running, set package name manually. The package name must be found in `adb shell ps`
-
-    calabash$ PACKAGE_NAME=com.my.package ANDROID_HOME=$ANDROID_HOME calabash-android run bin/my.apk
+    calabash$ calabash-android run bin/my.apk
