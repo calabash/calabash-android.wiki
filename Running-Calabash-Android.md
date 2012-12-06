@@ -10,7 +10,7 @@ If you see the following exception, make sure `META-INF` was deleted.
 
     jarsigner: unable to sign jar: java.util.zip.ZipException: invalid entry compressed size
 
-The new `calabash-android resign <apk>` command does the above in a cross platform manner.
+The [new](https://github.com/calabash/calabash-android/commit/147b364663571983c4215dc9c53e4d1cada04e38) `calabash-android resign <apk>` command does the above in a cross platform manner.
 
 An example run using Bash. Make sure `export ANDROID_HOME=/path/to/android-sdk-linux` is in `~/.bashrc`
 
