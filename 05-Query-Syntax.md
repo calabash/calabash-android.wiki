@@ -35,7 +35,7 @@ As you can see, `query` returns an [Array](http://ruby-doc.org/core-1.8.7/Array.
 
 ## Query syntax
 
-Query expressions are strings. We've already seen one example "button".
+Query expressions are strings. We've already seen one example: `"button"`.
 
 In general, a query expression is a sequence of sub-expressions separated by space: `"e0 e1 e2 ... en"`. Here, each of the sub-expressions has one of the types: `ClassName`, `Filter`, `DOM`. These types are described below. What is important to remember for now is: a query starts with all *root views* in the current screen, and will evaluate each sub-expression in turn (left to right). 
 
