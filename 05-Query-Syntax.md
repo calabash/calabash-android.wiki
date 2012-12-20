@@ -5,7 +5,7 @@ We've written a tutorial-style blog post at the [LessPainful Blog](http://blog.l
 This document serves as a reference for the syntax of queries.
 
 Query gives a nice "CSS-selector" like approach to finding view objects in your app screens.
-Here are some examples from our [sample app](https://github.com/LessPainful/goto_demoapp). To try it out start the console:
+Here are some examples from our [sample app](https://github.com/LessPainful/goto_demoapp). To try it out, we recommend starting the console:
 
     krukow:~/tmp/android$ calabash-android console login.apk 
     irb(main):001:0> start_test_server_in_background
