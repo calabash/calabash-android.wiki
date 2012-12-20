@@ -35,9 +35,9 @@ As you can see, `query` returns an [Array](http://ruby-doc.org/core-1.8.7/Array.
 
 ## Query syntax
 
-Query expressions are strings. We've already seen one example: `"button"`.
+Query expressions are strings. Queries match view objects in the current activity. We've already seen one example: `"button"` which selects buttons in the current activity.
 
-In general, a query expression is a sequence of sub-expressions separated by space: `"e0 e1 e2 ... en"`. Here, each of the sub-expressions has one of the types: `ClassName`, `Filter`, `DOM`. These types are described below. What is important to remember for now is: a query starts with all *root views* in the current screen, and will evaluate each sub-expression in turn (left to right). 
+In general, a query expression is a sequence of sub-expressions separated by space: `"e0 e1 e2 ... en"`. Here, each of the sub-expressions has one of the types: `ClassName`, `Filter`, `DOM`. These types are described below. What is important to remember for now is: a query starts with all *root views* in the current activity, and will evaluate each sub-expression in turn (left to right). 
 
 The second important thing is that a query has a direction. By default this direction is `descendant` which means from a given set of views, we will look "downwards" in the view hierarchy (this will be explained in more detail below). 
 
