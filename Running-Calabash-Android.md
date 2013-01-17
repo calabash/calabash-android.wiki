@@ -15,3 +15,7 @@ The [new](https://github.com/calabash/calabash-android/commit/147b364663571983c4
 An example run using Bash. Make sure `export ANDROID_HOME=/path/to/android-sdk-linux` is in `~/.bashrc`
 
     calabash$ calabash-android run bin/my.apk
+
+If `debug.keystore` is missing, it be [recreated](http://developer.android.com/tools/publishing/app-signing.html#cert) in ANDROID_HOME with the [following command](http://stackoverflow.com/a/4055893):
+
+    keytool -genkey -v -keystore debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000
