@@ -18,4 +18,4 @@ An example run using Bash. Make sure `export ANDROID_HOME=/path/to/android-sdk-l
 
 If `debug.keystore` is missing, it be [recreated](http://developer.android.com/tools/publishing/app-signing.html#cert) in ANDROID_HOME with the [following command](http://stackoverflow.com/a/4055893):
 
-    keytool -genkey -v -keystore debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000
+    keytool -genkey -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
