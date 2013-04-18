@@ -11,7 +11,7 @@ You can update the versions file if you want to. (`ruby-gem/lib/calabash-android
 
 ## From 0.3.0
 You need Android SDK level 16 installed as well as bundler and rake.
-To build and install the gem go to the `ruby-gem` folder run `rake install`
+To build and install the gem go to the `ruby-gem` folder run `rake build`
 
     cd ruby-gem
     rake build
