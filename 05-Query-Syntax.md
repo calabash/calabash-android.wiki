@@ -65,8 +65,6 @@ this means "first find all linearLayouts, then inside of those, find all the edi
 
 By default the direction is `descendant`, which intuitively means "search amongst all subviews (or sub-views of sub-views, etc)." 
 
-Right now only `descendant` direction is supported.
-
 ## Filtering
 
 Selects a sub-set of views that have certain properties (e.g., certain text or ids). The general form of a filter is:
