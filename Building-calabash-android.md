@@ -24,3 +24,5 @@ Note that only files that are added to git are included in the gem. That means y
      using the classloader AntClassLoader[]
 
 On Ubuntu, make sure ANDROID_HOME is set and exported with `export ANDROID_HOME=/path/to/android-sdk` in `~/.bashrc`
+
+In case you receive a compile error regarding google maps, please go to the android sdk manager (enter the android command in terminal) and then install the latest google APIs.
