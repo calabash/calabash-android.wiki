@@ -30,3 +30,13 @@ As usual, anything you can query, you can touch (but the element must be visible
 You can use the `set_text` function to set the text using JavaScript (your query must be a textfield or textarea).
 
     set_text "webView css:input.login", "ruk"
+
+#Cordova Web Views
+
+Note that when using cordova android platform or cordova webviews you must instead specify cordovaWebView, like so:
+
+    query("cordovaWebView css:'#header'")
+    query("cordovaWebView css:'.js-current-repository'")
+    query("cordovaWebView css:'a'")
+
+If you don't specify cordovaWebView your calabash test will completely fail to recognise webview and you'll probably cry.
