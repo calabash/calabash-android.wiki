@@ -27,13 +27,15 @@ As usual, anything you can query, you can touch (but the element must be visible
 
 # Entering text
 
-You can use the `enter_text` method to enter text in a webview in addition to any other android widget.
+You can use the `enter_text` method to enter text in a webview (in addition to any other android widget).
 
     enter_text("webView css:'input.login'", "ruk")
 
 This will enter the text "run" into the first input field of the class 'login'.
 
-#Cordova Web Views
+If the input field already has focus, you can use `keyboard_enter_text(text)` to append the **text**.
+
+# Cordova Web Views
 
 Note that when using cordova android platform or cordova webviews you must instead specify cordovaWebView, like so:
 
