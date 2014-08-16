@@ -16,7 +16,7 @@ The string after css: can be any css selector.
 
     query("webView css:'*'")
 
-*Note* query will only return DOM nodes that are visible on the screeen! (They should be visible and their center should be within the webview viewport).
+*Note* query will only return DOM nodes that are visible on the screeen! (They should be visible and their center should be within the webview viewport). You can, as with any other queries, disable visibility filtering by adding 'all' at the start of your query string. `query("all webView css:'*'")`
 
 # Touching
 
