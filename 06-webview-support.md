@@ -27,9 +27,11 @@ As usual, anything you can query, you can touch (but the element must be visible
 
 # Entering text
 
-You can use the `set_text` function to set the text using JavaScript (your query must be a textfield or textarea).
+You can use the `enter_text` method to enter text in a webview in addition to any other android widget.
 
-    set_text "webView css:input.login", "ruk"
+    enter_text("webView css:'input.login'", "ruk")
+
+This will enter the text "run" into the first input field of the class 'login'.
 
 #Cordova Web Views
 
