@@ -29,7 +29,7 @@ As usual, anything you can query, you can touch (but the element must be visible
 
 You can use the `enter_text` method to enter text in a webview (in addition to any other android widget).
 
-    enter_text("webView css:'input.login'", "ruk")
+    enter_text("webView css:'input.login'", "run")
 
 This will enter the text "run" into the first input field of the class 'login'.
 
