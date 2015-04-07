@@ -7,4 +7,4 @@ When working with dialogs on Android lower than 4.2, be sure to hide the keyboar
 
 Use `hide_soft_keyboard` before issuing a gesture when working with a dialog.
 
-This can also happen on newer devices, if the keyboard is **showing** before a dialog is opened, but immediately closed afterwards. The solution remains the same.
+This can also happen on Android >= 4.2, if the keyboard is **showing** before a dialog is opened, but immediately closed afterwards. The solution remains the same.
