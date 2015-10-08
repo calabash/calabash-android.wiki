@@ -37,10 +37,14 @@ If the input field already has focus, you can use `keyboard_enter_text(text)` to
 
 # Cordova Web Views
 
-Note that when using cordova android platform or cordova webviews you must instead specify cordovaWebView, like so:
+Note that when using cordova android platform or cordova webviews you must instead specify cordovaWebView or SystemWebView, like so:
 
     query("cordovaWebView css:'#header'")
     query("cordovaWebView css:'.js-current-repository'")
     query("cordovaWebView css:'a'")
 
-If you don't specify cordovaWebView your calabash test will completely fail to recognise webview and you'll probably cry.
+    query("SystemWebView css:'#header'")
+    query("SystemWebView css:'.js-current-repository'")
+    query("SystemWebView css:'a'")
+
+If you don't specify cordovaWebView or SystemWebView your calabash test will completely fail to recognize the webview and you'll probably cry.
