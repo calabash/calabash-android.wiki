@@ -48,3 +48,13 @@ Note that when using cordova android platform or cordova webviews you must inste
     query("SystemWebView css:'a'")
 
 If you don't specify cordovaWebView or SystemWebView your calabash test will completely fail to recognize the webview and you'll probably cry.
+
+# JavaScript alerts
+
+When an alert is displayed (via the `window.alert()` method), you can confirm its appearance on screen with
+
+    Then I wait to see "The alert text"
+
+and you can dismiss it with
+
+    Then I press "OK"
