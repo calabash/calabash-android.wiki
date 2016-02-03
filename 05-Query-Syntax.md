@@ -2,8 +2,6 @@ Note: query requires Calabash Android version 0.4.0.pre2 or above.
 
 The Calabash Android ruby API has a method `query` that selects one or more visible view objects in the current screen in your app. The `query` method takes a string argument that describes which objects to "query".
 
-We've written a tutorial-style blog post at the [LessPainful Blog](http://blog.lesspainful.com/2012/12/18/Android-Query).
-
 This document serves as a reference for the syntax of queries.
 
 Query gives a nice "CSS-selector" like approach to finding view objects in your app screens.
