@@ -49,6 +49,15 @@ Note that when using cordova android platform or cordova webviews you must inste
 
 If you don't specify cordovaWebView or SystemWebView your calabash test will completely fail to recognize the webview and you'll probably cry.
 
+# React Native Web Views
+
+Similar to Cordova, when using react native, you need to specify `reactWebView`instead of `webView` like so
+
+    query("reactWebView css:'#header'")
+    query("reactWebView css:'.js-current-repository'")
+    query("reactWebView css:'a'")
+
+
 # JavaScript alerts
 
 When an alert is displayed (via the `window.alert()` method), you can confirm its appearance on screen with
