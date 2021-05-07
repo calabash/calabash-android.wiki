@@ -1,4 +1,6 @@
-We also have some gestures we can use with the **perform_action** method like `perform_action('touch_coordinate', x, y)`
+We also have some gestures we can use with the **perform_action** method. 
+
+Example `perform_action('touch_coordinate', x, y)`
 
 | Gesture | Parameters | Function |
 |--------|----------|-----------|
