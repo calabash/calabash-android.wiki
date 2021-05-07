@@ -1,4 +1,4 @@
-# Using UIAutomator2
+## Using UIAutomator2
 
 To benefit from UIAutomator2 test capabilities (like interacting with other apps or system elements), you must start the test server with:
 `start_test_server_in_background(with_uiautomator: true)`
