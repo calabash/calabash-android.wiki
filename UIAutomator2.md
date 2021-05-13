@@ -9,6 +9,7 @@ Then you will be able to use the command perform_action('*method*', *{parameters
 |--------|----------|-----------|
 | uiautomator_touch_text | Text | Tap on element with text |
 | uiautomator_touch_partial_text | Text | Tap on element containing text |
+| uiautomator_drag_coordinates | x origin, x destination, y origin, y destination, (optional) steps | Drag on the given coordinates |
 | pull_notification | none | Open the notification shutter |
 | clear_notifications | none | Clear notifications and close the shutter |
 | uiautomator_text_dump | none | Dumps text from elements in the UI hierarchy |
