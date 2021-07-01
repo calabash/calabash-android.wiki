@@ -13,7 +13,7 @@ Then you will be able to use the command perform_action('*method*', *{parameters
 | pull_notification | none | Open the notification shutter |
 | clear_notifications | none | Clear notifications and close the shutter |
 | uiautomator_text_dump | none | Dumps text from elements in the UI hierarchy |
-| uiautomator_ui_dump | Text | Dumps elements in the UI hierarchy |
+| uiautomator_ui_dump | none | Dumps elements in the UI hierarchy |
 | wifi | 'on' or 'off' | Switch device wifi on or off |
 | wait_for_idle_sync | none | Wait for idle state |
 
