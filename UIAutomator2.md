@@ -15,7 +15,7 @@ Then you will be able to use the command perform_action('*method*', *{parameters
 | uiautomator_text_dump | none | Dumps text from elements in the UI hierarchy |
 | uiautomator_ui_dump | none | Dumps elements in the UI hierarchy |
 | wifi | 'on' or 'off' | Switch device wifi on or off |
-| wait_for_idle_sync | none | Wait for idle state |
+| wait_for_idle_sync | timeout in seconds | Wait for idle state |
 
 And the more advanced command `uiautomator_execute` which takes 4 arguments.
 
