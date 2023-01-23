@@ -98,4 +98,5 @@ Where **strategy** and **parentstrategy** can be:
 | pkg | package name from application of ui element |
 
 **max_scrolls** is a integer number and It is maxiumum number of times the screen can be scrolled.
+
 **container_strategy** and **container_locator**  If screen layout contains multiple container and the scrolling to be peformed on a specific container then parent strategy and locator should be provided and for the single container the arugments can be ignored.
