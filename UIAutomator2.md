@@ -62,3 +62,40 @@ Where **strategy** and **action** can be:
 | isLongClickable | can the element be long clicked? |
 | isScrollable | is the element scrollable? |
 | isSelected | is the element selected? |
+
+
+
+For entering text into the input text field can be performed with:
+
+`perform_action('uiautomator_set_text', 'strategy', 'locator', element index, 'input text')`
+
+input text is the text value which needs to be into the field.
+
+Scrolling to the element can be performed by Horizontally and vertically with the following commands.
+
+For vertical scrolling the command is:
+
+`perform_action('uiautomator_vertically_scroll_to_element', 'strategy', 'locator', 'container_strategy', 'container_locator', 'max_scrolls')`
+
+For horizontal scrolling the command is:
+
+`perform_action('uiautomator_horizontally_scroll_to_element', 'strategy', 'locator', 'container_strategy', 'container_locator', 'max_scrolls')`
+
+
+Where **strategy** and **parentstrategy** can be:
+| strategy | description |
+|----------|-------------|
+| class | class type of ui element |
+| res | element resource |
+| desc | ui element description |
+| descContains | ui element description contains |
+| descEndsWith | ui element description ends with |
+| descStartWith | ui element description starts with text |
+| text | ui element with text |
+| textContains | ui element contains text  |
+| textEndsWith | ui element ends with text |
+| textStartWith | ui element starts with text |
+| pkg | package name from application of ui element |
+
+**max_scrolls** is a integer number and It is maxiumum number of times the screen can be scrolled.
+**container_strategy** and **container_locator**  If screen layout contains multiple container and the scrolling to be peformed on a specific container then parent strategy and locator should be provided and for the single container the arugments can be ignored.
