@@ -100,3 +100,17 @@ Where **strategy** and **parentstrategy** can be:
 **max_scrolls** is a integer number and It is maxiumum number of times the screen can be scrolled.
 
 **container_strategy** and **container_locator**  If screen layout contains multiple container and the scrolling to be peformed on a specific container then parent strategy and locator should be provided and for the single container the arugments can be ignored.
+
+Additional to the above scrolling method, below Scrolling can be performed in forward or backward direction for both vertical and horizontal.
+
+For vertical scrolling FORWARD/BACKWARD the command is:
+
+`perform_action('uiautomator_vertically_scroll_forward_or_backward_to_element', 'direction', 'strategy', 'locator', 'max_scrolls')`
+`perform_action('uiautomator_vertically_scroll_forward_or_backward_to_element', 'FORWARD', 'strategy', 'locator', 'max_scrolls')`
+`perform_action('uiautomator_vertically_scroll_forward_or_backward_to_element', 'BACKWARD', 'strategy', 'locator', 'max_scrolls')`
+
+For horizontal scrolling the command is:
+
+`perform_action('uiautomator_horizontally_scroll_forward_or_backward_to_element', 'FORWARD', 'strategy', 'locator', 'max_scrolls')`
+`perform_action('uiautomator_horizontally_scroll_forward_or_backward_to_element', 'BACKWARD', 'strategy', 'locator', 'max_scrolls')`
+
